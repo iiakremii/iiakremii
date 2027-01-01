@@ -32,7 +32,7 @@ flowchart LR
 | Answerable questions that cite a correct document | 33 of 40 |
 | Count, search and calculation questions, exact value | 6 of 6 |
 
-**Built with** TypeScript, Next.js, LangGraph, Go, SQLite and Ollama<!--docupilot-->
+**Built with** TypeScript, Next.js, LangGraph, Go, SQLite and Ollama · **[See the code](https://github.com/iiakremii/docupilot)**
 
 </details>
 
