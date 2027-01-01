@@ -80,14 +80,14 @@ A mobile app prototype in French for landlords in Tunisia: swipe on tenant profi
 </details>
 
 <details>
-<summary><b>My Assistant</b>: a daily-life companion app built by a team</summary>
+<summary><b>My Assistant</b>: a companion app for autistic people, built by a team</summary>
 <br>
 
-A mobile app to plan tasks, split them into steps and talk to an AI assistant that can also see through the camera.
+Our team project at ESPRIT. It helps with daily routines and communication: plan tasks and split them into steps, talk to an AI assistant that can also see through the camera, and control the lights and temperature at home.
 
 <a href="assets/my-assistant.gif"><img src="assets/my-assistant.gif" alt="My Assistant demo: chat with an AI character, camera call and task planning" width="560"></a>
 
-**Built with** Flutter, NestJS and Gemini · **[Download the full video](https://github.com/iiakremii/iiakremii/raw/main/assets/my-assistant.mp4)**
+**Built with** Flutter, NestJS, Gemini, Firebase and ESP32 · **[Download the full video](https://github.com/iiakremii/iiakremii/raw/main/assets/my-assistant.mp4)**
 
 </details>
 
