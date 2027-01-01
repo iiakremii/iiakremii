@@ -73,7 +73,9 @@ flowchart LR
 <summary><b>Eejar</b>: find a tenant by swiping</summary>
 <br>
 
-A mobile app prototype in French for landlords in Tunisia: swipe on tenant profiles, publish a property in five steps and follow your matches.
+I built this app's interface during a two-month internship at Eejar, turning Figma designs into working screens with smooth animations.
+
+It is a prototype in French for landlords in Tunisia: swipe on tenant profiles, publish a property in five steps and follow your matches.
 
 **Built with** Flutter · **[See the demo and the code](https://github.com/iiakremii/swiping-eejar-clean)**
 
