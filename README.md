@@ -1,28 +1,96 @@
-# Hi, I'm Mohamed Akram Bachta 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Mohamed Akram Bachta, software engineer: AI, backend, web and mobile">
+</picture>
 
-**Software engineer from Tunisia, trained at ESPRIT.** I build AI features that work in real applications, from the model to the screen. I also measure how well they work and say where they fail.
+I build AI features that work in real applications, from the model to the screen. I also measure how well they work and say where they fail. Trained at ESPRIT, based in Tunisia.
+
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/akram-bachta-6b546a227/)
 
 ## Selected work
 
-Projects without a link are in private repositories.
+*Click a project to see how it works.*
 
-**DocuPilot** · *TypeScript, Next.js, LangGraph, Go, SQLite*<br>
-Ask questions about your own documents and get answers with their source. It runs fully on a laptop. In my tests it refused all 10 questions that the documents could not answer, instead of guessing.
+<details open>
+<summary><b>DocuPilot</b>: ask your documents a question, get an answer with its source</summary>
+<br>
 
-**Emotion detection for call centers** · *Python, PyTorch, FastAPI, React*<br>
-My final-year engineering project, hosted by 3S. It listens to Tunisian phone calls and flags the ones a supervisor should review, with 80% accuracy across 36 real calls. It runs on a 4 GB graphics card.
+It runs fully on a laptop, and says "not found" instead of guessing.
 
-**Eejar** · *Flutter*<br>
-A mobile app prototype where landlords find tenants by swiping.
+```mermaid
+flowchart LR
+  Q(["Question"]) --> S["Search<br/>words and meaning"]
+  S --> R["Rank<br/>best passages"]
+  R --> C{"Is the answer there?"}
+  C -->|yes| A["Answer<br/>with its source"]
+  C -->|no| N["Not found"]
+```
 
-**[Wingman](https://github.com/Emna147/wingman)** · *Next.js, MongoDB, Gemini*<br>
-A travel planner built by a team. I built the travel budget tracker, which reads receipts with AI.
+| My tests | Result |
+|---|---|
+| Questions the documents cannot answer, correctly refused | 10 of 10 |
+| Answerable questions that cite a correct document | 33 of 40 |
+| Count, search and calculation questions, exact value | 6 of 6 |
 
-**[NestJS Auth API](https://github.com/iiakremii/nestjs-auth-apis)** · *NestJS, MongoDB*<br>
-Accounts, renewable sessions, password reset and role permissions.
+**Built with** TypeScript, Next.js, LangGraph, Go, SQLite and Ollama<!--docupilot-->
+
+</details>
+
+<details>
+<summary><b>Emotion detection for call centers</b>: find the calls a supervisor should hear</summary>
+<br>
+
+My final-year engineering project, hosted by 3S. It analyses Tunisian phone calls on a 4 GB graphics card and shows the results in a web dashboard.
+
+- Flags the calls worth reviewing with **80% accuracy**, across 36 real calls
+- Agreement with human labels: **0.47**, where two people agree at 0.62 (Cohen's kappa)
+- Main finding: the emotion is in the **voice**, not in the words
+
+**Built with** Python, PyTorch, FastAPI, React and PostgreSQL · *Private, because it contains customer data*
+
+</details>
+
+<details>
+<summary><b>Wingman</b>: a travel planner built by a team</summary>
+<br>
+
+I built the travel budget tracker. You photograph a receipt, and AI turns it into an expense.
+
+```mermaid
+flowchart LR
+  P["Photo of a receipt"] --> G["Gemini reads it"]
+  G --> U["You check it"]
+  U --> E["Saved in your budget"]
+```
+
+**Built with** Next.js, React, MongoDB and Gemini · **[See the code](https://github.com/Emna147/wingman)**
+
+</details>
+
+<details>
+<summary><b>Eejar</b>: find a tenant by swiping</summary>
+<br>
+
+A mobile app prototype in French for landlords in Tunisia: swipe on tenant profiles, publish a property in five steps and follow your matches.
+
+**Built with** Flutter<!--eejar-->
+
+</details>
+
+<details>
+<summary><b>NestJS Auth API</b>: accounts, sessions and permissions</summary>
+<br>
+
+Renewable sessions, password reset by email and permissions for each role.
+
+**Built with** NestJS, TypeScript and MongoDB · **[See the code](https://github.com/iiakremii/nestjs-auth-apis)**
+
+</details>
 
 ## Tools I use
 
-- **AI:** Python, PyTorch, LangGraph, retrieval (RAG), local language models
-- **Backend:** TypeScript, NestJS, FastAPI, PostgreSQL, MongoDB
-- **Web and mobile:** React, Next.js, Flutter
+| Area | Tools |
+|---|---|
+| **AI** | Python, PyTorch, LangGraph, retrieval (RAG), local language models |
+| **Backend** | TypeScript, NestJS, FastAPI, PostgreSQL, MongoDB |
+| **Web and mobile** | React, Next.js, Flutter |
