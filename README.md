@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Mohamed Akram Bachta, software engineer: AI, backend, web and mobile">
+  <img src="assets/banner-light.svg" width="100%" alt="Akram Bachta, software engineer: AI, backend, web and mobile">
 </picture>
 
 I build AI features that work in real applications, from the model to the screen. I also measure how well they work and say where they fail. Trained at ESPRIT, based in Tunisia.
