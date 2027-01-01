@@ -73,7 +73,7 @@ flowchart LR
 
 A mobile app prototype in French for landlords in Tunisia: swipe on tenant profiles, publish a property in five steps and follow your matches.
 
-**Built with** Flutter<!--eejar-->
+**Built with** Flutter · **[See the code](https://github.com/iiakremii/swiping-eejar-clean)**
 
 </details>
 
