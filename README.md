@@ -17,6 +17,8 @@ I build AI features that work in real applications, from the model to the screen
 
 It runs fully on a laptop, and says "not found" instead of guessing.
 
+<a href="https://github.com/iiakremii/docupilot/blob/main/docs/demo.mp4"><img src="assets/docupilot.gif" alt="DocuPilot demo: add a file, ask a question, get the answer with its source" width="800"></a>
+
 ```mermaid
 flowchart LR
   Q(["Question"]) --> S["Search<br/>words and meaning"]
@@ -32,7 +34,7 @@ flowchart LR
 | Answerable questions that cite a correct document | 33 of 40 |
 | Count, search and calculation questions, exact value | 6 of 6 |
 
-**Built with** TypeScript, Next.js, LangGraph, Go, SQLite and Ollama · **[See the code](https://github.com/iiakremii/docupilot)**
+**Built with** TypeScript, Next.js, LangGraph, Go, SQLite and Ollama · **[Watch the demo](https://github.com/iiakremii/docupilot/blob/main/docs/demo.mp4)** · **[See the code](https://github.com/iiakremii/docupilot)**
 
 </details>
 
@@ -46,7 +48,7 @@ My final-year engineering project, hosted by 3S. It analyses Tunisian phone call
 - Agreement with human labels: **0.47**, where two people agree at 0.62 (Cohen's kappa)
 - Main finding: the emotion is in the **voice**, not in the words
 
-**Built with** Python, PyTorch, FastAPI, React and PostgreSQL · **[See the code](https://github.com/iiakremii/call-center-emotion-detection)**, without the customer data
+**Built with** Python, PyTorch, FastAPI, React and PostgreSQL · **[Watch the demo](https://github.com/iiakremii/call-center-emotion-detection/blob/main/docs/demo.mp4)** · **[See the code](https://github.com/iiakremii/call-center-emotion-detection)**, without the customer data
 
 </details>
 
@@ -73,7 +75,19 @@ flowchart LR
 
 A mobile app prototype in French for landlords in Tunisia: swipe on tenant profiles, publish a property in five steps and follow your matches.
 
-**Built with** Flutter · **[See the code](https://github.com/iiakremii/swiping-eejar-clean)**
+**Built with** Flutter · **[Watch the demo](https://github.com/iiakremii/swiping-eejar-clean/blob/main/docs/demo.mp4)** · **[See the code](https://github.com/iiakremii/swiping-eejar-clean)**
+
+</details>
+
+<details>
+<summary><b>My Assistant</b>: a daily-life companion app built by a team</summary>
+<br>
+
+A mobile app to plan tasks, split them into steps and talk to an AI assistant that can also see through the camera.
+
+<a href="https://github.com/iiakremii/iiakremii/blob/main/assets/my-assistant.mp4"><img src="assets/my-assistant.gif" alt="My Assistant demo: chat with an AI character, camera call and task planning" width="560"></a>
+
+**Built with** Flutter, NestJS and Gemini · **[Watch the demo](https://github.com/iiakremii/iiakremii/blob/main/assets/my-assistant.mp4)**
 
 </details>
 
