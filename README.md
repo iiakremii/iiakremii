@@ -46,7 +46,7 @@ My final-year engineering project, hosted by 3S. It analyses Tunisian phone call
 - Agreement with human labels: **0.47**, where two people agree at 0.62 (Cohen's kappa)
 - Main finding: the emotion is in the **voice**, not in the words
 
-**Built with** Python, PyTorch, FastAPI, React and PostgreSQL · *Private, because it contains customer data*
+**Built with** Python, PyTorch, FastAPI, React and PostgreSQL · **[See the code](https://github.com/iiakremii/call-center-emotion-detection)**, without the customer data
 
 </details>
 
